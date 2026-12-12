@@ -1,0 +1,6 @@
+{
+  "name": "Rajendra Pharma Care - Medical & Surgical Store, Saheed Nagar Bhubaneswar",
+  "description": "Official digital platform for Rajendra Pharma Care (Plot No-216, Street Number 6, E-Block, Saheed Nagar, Bhubaneswar, Odisha 751007). Medical & surgical store, product showcase, 20% discount on medicines, and home delivery.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

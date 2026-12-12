@@ -1,0 +1,1339 @@
+# PROJECT NAME: RAJENDRA PHARMA
+## AI-POWERED HEALTHCARE, PHARMACY & DOCTOR APPOINTMENT ECOSYSTEM
+
+Act as a Senior Full Stack Developer, Software Architect, AI Engineer, UI/UX Designer, Database Architect, and Cloud Application Specialist.
+
+Your task is to design and develop a complete, production-ready, AI-powered healthcare ecosystem named RAJENDRA PHARMA.
+
+The application should connect patients, doctors, clinics, pharmacies, and diagnostic centres through one simple and intelligent digital platform.
+
+The primary objective is to make healthcare accessible and convenient.
+
+Users should be able to:
+- Find qualified doctors.
+- Book doctor appointments.
+- Find nearby clinics.
+- Find nearby pharmacies.
+- Check medicine availability.
+- Submit medicine enquiries.
+- Book diagnostic tests.
+- Make online payments.
+- Get directions using Google Maps.
+- Receive appointment reminders.
+- Access their booking history.
+- Use an AI-powered healthcare assistant.
+
+The platform should initially support Rajendra Pharma's own business network and allow multiple external doctors, pharmacies, clinics, and diagnostic centres to register in the future.
+
+IMPORTANT DEVELOPMENT REQUIREMENT:
+
+Build a real, fully functional application, not just a static website or frontend prototype.
+
+All buttons, forms, database operations, authentication, payments, bookings, AI features, and integrations must work.
+
+==================================================
+1. TECHNOLOGY STACK AND ARCHITECTURE
+==================================================
+
+Use a cloud-managed architecture that does not require the business owner to manage traditional DevOps infrastructure.
+
+FRONTEND:
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- Tailwind CSS
+- React Router DOM
+- Axios
+- Chart.js
+- React Hook Form
+
+BACKEND AND DATABASE:
+- Supabase
+- PostgreSQL
+- Supabase Authentication
+- Supabase Storage
+- Supabase Edge Functions
+- Supabase Row Level Security
+
+AUTOMATION:
+- n8n Cloud
+- Secure Webhooks
+- HTTP Request nodes
+- AI Agent workflows
+- Third-party API integrations
+
+AI:
+- Google Gemini API
+- OpenAI API as an optional provider
+- AI chatbot
+- AI search
+- AI enquiry management
+- AI business analytics
+- AI voice assistance
+
+PAYMENT:
+- Razorpay Payment Gateway
+- Razorpay Checkout
+- Razorpay Webhooks
+- Refund APIs
+
+MAPS:
+- Google Maps Platform
+- Places API where available
+- Maps Directions
+- Geolocation API
+
+DEPLOYMENT:
+- Netlify
+- GitHub
+- Supabase Cloud
+
+MEDIA STORAGE:
+- Supabase Storage
+- Cloudinary as an optional image optimization provider
+
+NOTIFICATIONS:
+- Email provider
+- WhatsApp Business Platform
+- SMS provider
+- Firebase Cloud Messaging
+
+Do not introduce Kubernetes, Jenkins, self-managed servers, or complex DevOps requirements.
+
+Use managed cloud services and serverless functions.
+
+IMPORTANT:
+Use Supabase Edge Functions or an equivalent trusted backend for all privileged operations. Never expose service-role keys, payment secrets, AI secrets, or private API credentials in the browser.
+
+==================================================
+2. BRAND IDENTITY AND WEBSITE DESIGN
+==================================================
+
+Brand Name:
+RAJENDRA PHARMA
+
+Tagline:
+"Your Healthcare, Just a Click Away."
+
+Create a premium, trustworthy, modern healthcare platform.
+
+DESIGN:
+- Medical blue primary colour.
+- Healthcare green secondary colour.
+- White and light grey background.
+- Modern typography.
+- Rounded cards.
+- Clean layouts.
+- Professional medical icons.
+- High-quality healthcare images.
+- Subtle animations.
+- Attractive dashboards.
+- Mobile-first responsive design.
+
+The website must look like a premium healthcare marketplace.
+
+Avoid clutter and complicated navigation.
+
+Make it accessible to elderly users and people with limited technical knowledge.
+
+Support:
+- English.
+- Hindi.
+- Odia.
+
+All translated content should be reviewed for accuracy.
+
+==================================================
+3. PUBLIC HOMEPAGE
+==================================================
+
+Build a professional homepage.
+
+HEADER:
+- Rajendra Pharma logo.
+- Home.
+- Find Doctors.
+- Book Appointment.
+- Find Pharmacy.
+- Medicines.
+- Diagnostic Tests.
+- About Us.
+- Contact Us.
+- Login / Register.
+
+HERO SECTION:
+
+Headline:
+"Your Healthcare, Just a Click Away."
+
+Description:
+"Discover trusted doctors, book appointments, locate nearby pharmacies, explore medicines, and access healthcare services with ease."
+
+MAIN SEARCH:
+- Search doctors.
+- Search specializations.
+- Search clinics.
+- Search medicines.
+- Search pharmacies.
+
+PRIMARY BUTTONS:
+- Find a Doctor.
+- Book Appointment.
+- Find Pharmacy.
+- Explore Medicines.
+- Ask AI Assistant.
+
+HOMEPAGE SECTIONS:
+1. Featured Doctors.
+2. Popular Specializations.
+3. Nearby Pharmacies.
+4. Associated Clinics.
+5. Diagnostic Services.
+6. Featured Products.
+7. How It Works.
+8. Why Choose Rajendra Pharma?
+9. Customer Testimonials.
+10. Healthcare Articles.
+11. Frequently Asked Questions.
+12. Contact Details.
+
+Add a floating AI chatbot on all important pages.
+
+==================================================
+4. USER REGISTRATION AND AUTHENTICATION
+==================================================
+
+Use Supabase Authentication.
+
+Implement:
+- Email registration.
+- Email verification.
+- Login.
+- Logout.
+- Forgot password.
+- Reset password.
+- Google login where configured.
+- Session management.
+- Protected pages.
+- Role-based authorization.
+
+USER ROLES:
+1. SUPER_ADMIN
+2. ADMIN
+3. STAFF
+4. DOCTOR
+5. PHARMACY_OWNER
+6. CLINIC_MANAGER
+7. DIAGNOSTIC_PARTNER
+8. PATIENT
+
+Allow visitors to explore doctors, clinics, stores, and public products without registration.
+
+Require login only when personal data, bookings, or protected services are involved.
+
+Implement secure authorization using Supabase Auth and database Row Level Security.
+
+==================================================
+5. LOGIN HISTORY AND SECURITY ACTIVITY
+==================================================
+
+Create a complete login history system.
+
+Create login_history table.
+
+Fields:
+- ID.
+- User ID.
+- Login timestamp.
+- Logout timestamp.
+- Device type.
+- Browser.
+- Session ID.
+- Login status.
+- Optional privacy-controlled IP metadata.
+
+ADMIN FEATURES:
+- View login history.
+- Search by user.
+- Filter by date.
+- View successful login attempts.
+- View failed login attempts.
+- View active sessions.
+- Revoke sessions where supported.
+- Identify suspicious activities.
+- Export login history.
+
+PATIENT FEATURES:
+Create a "Login & Security History" section.
+
+Allow users to:
+- View recent logins.
+- Review devices.
+- Review login dates.
+- Manage available sessions.
+- Log out from other sessions where supported.
+
+Do not store passwords or authentication tokens in login logs.
+
+Implement suitable audit log retention policies.
+
+==================================================
+6. DOCTOR DISCOVERY SYSTEM
+==================================================
+
+Create a doctor discovery platform.
+
+SEARCH FILTERS:
+- Doctor name.
+- Specialization.
+- Clinic name.
+- City.
+- Location.
+- Consultation fee.
+- Available date.
+- Languages.
+
+SPECIALIZATIONS:
+- General Physician.
+- Cardiologist.
+- Dermatologist.
+- Dentist.
+- Pediatrician.
+- Orthopedic.
+- Gynecologist.
+- ENT Specialist.
+- Neurologist.
+- Ophthalmologist.
+- Other configurable specialties.
+
+DOCTOR PROFILE:
+- Doctor photograph.
+- Full name.
+- Qualifications.
+- Specialization.
+- Verified registration details.
+- Years of experience.
+- Consultation fee.
+- Languages.
+- Clinic details.
+- Working hours.
+- Available slots.
+- Verified reviews.
+
+Provide filters and sorting.
+
+Only show verified doctors as verified.
+
+==================================================
+7. DOCTOR APPOINTMENT BOOKING
+==================================================
+
+Create a complete doctor appointment booking system.
+
+Make booking possible within three simple steps.
+
+STEP 1: FIND DOCTOR
+- Search doctors.
+- Filter specializations.
+- View doctor profile.
+- Select associated clinic.
+
+STEP 2: CHOOSE APPOINTMENT
+- Select appointment date.
+- View live available slots.
+- Select time.
+- Enter patient information.
+- Select appointment type where supported.
+
+STEP 3: CONFIRM BOOKING
+- Review appointment details.
+- View consultation fee.
+- Select payment option.
+- Confirm booking.
+- Generate unique appointment ID.
+- Display confirmation.
+
+APPOINTMENT FEATURES:
+- Book appointment.
+- Reschedule appointment.
+- Cancel appointment.
+- View booking history.
+- Download appointment confirmation.
+- View booking status.
+- Receive notifications.
+- Get clinic directions.
+
+APPOINTMENT STATUSES:
+- Pending.
+- Payment Pending.
+- Confirmed.
+- Checked In.
+- Completed.
+- Cancelled.
+- No Show.
+- Refund Pending.
+- Refunded.
+
+Implement server-side slot locking, transaction-safe booking, and idempotency to prevent double bookings.
+
+Never expose another patient's private appointment information.
+
+==================================================
+8. DOCTOR DASHBOARD
+==================================================
+
+Create a dedicated doctor dashboard.
+
+FEATURES:
+- Secure login.
+- Doctor profile.
+- Qualification details.
+- Registration verification.
+- Clinic association.
+- Specialization management.
+- Working days.
+- Available timings.
+- Appointment slot creation.
+- Upcoming appointments.
+- Appointment acceptance.
+- Appointment rescheduling.
+- Appointment cancellation.
+- Patient appointment details.
+- Consultation status.
+
+Allow doctors to manage their own availability.
+
+Doctors should only access patient information required for their authorized healthcare interactions.
+
+==================================================
+9. PHARMACY AND CLINIC LOCATOR
+==================================================
+
+Create a map-based discovery system.
+
+Users can find:
+- Rajendra Pharma stores.
+- Partner pharmacies.
+- Associated clinics.
+- Diagnostic centres.
+
+FEATURES:
+- Google Maps integration.
+- Current location permission.
+- Manual location search.
+- Nearby store search.
+- Nearby clinic search.
+- Distance calculation.
+- Business working hours.
+- Contact numbers.
+- Services.
+- Directions.
+
+STORE CARDS:
+- Store name.
+- Store image.
+- Address.
+- Contact number.
+- Opening hours.
+- Available services.
+- Distance.
+- Call Store.
+- View on Map.
+- Get Directions.
+
+CLINIC CARDS:
+- Clinic name.
+- Associated doctors.
+- Address.
+- Contact details.
+- Working hours.
+- Available appointment services.
+- Book Appointment.
+- Get Directions.
+
+If location permission is denied, provide manual location search.
+
+Never invent distances, availability, or opening hours.
+
+==================================================
+10. MEDICINE AND PRODUCT MANAGEMENT
+==================================================
+
+Create a pharmaceutical product discovery system.
+
+CATEGORIES:
+- Tablets.
+- Capsules.
+- Syrups.
+- Injections.
+- Healthcare Products.
+- Medical Supplies.
+- Other configurable categories.
+
+PRODUCT INFORMATION:
+- Product name.
+- Product image.
+- Manufacturer.
+- Composition.
+- Packaging.
+- Description.
+- Product category.
+- Availability.
+- Store inventory.
+
+FEATURES:
+- Search products.
+- Search by composition.
+- Search by manufacturer.
+- Filter by category.
+- Check availability.
+- Select pharmacy.
+- Submit product enquiry.
+- Upload prescription securely when required.
+
+INVENTORY:
+- Store-specific inventory.
+- Stock quantity.
+- Minimum stock threshold.
+- Availability status.
+- Stock updates.
+- Low-stock alerts.
+
+Prescription-only products must require appropriate prescription verification and pharmacist oversight.
+
+Do not provide unrestricted online medicine sales.
+
+==================================================
+11. PHARMACY PARTNER DASHBOARD
+==================================================
+
+Create a pharmacy management portal.
+
+FEATURES:
+- Pharmacy registration.
+- Admin verification.
+- Store profile.
+- Location management.
+- Working hours.
+- Product management.
+- Inventory management.
+- Stock updates.
+- Product availability.
+- Customer enquiries.
+- Order management where legally permitted.
+- Reports.
+- Business analytics.
+
+Allow the main administrator to manage partner permissions.
+
+==================================================
+12. DIAGNOSTIC TEST BOOKING
+==================================================
+
+Create a diagnostic booking module.
+
+FEATURES:
+- Search diagnostic tests.
+- Browse test categories.
+- View test information.
+- Select diagnostic centre.
+- View prices.
+- Check available slots.
+- Book diagnostic tests.
+- Select home sample collection where available.
+- Pay online.
+- Track booking status.
+- Access reports securely.
+
+DIAGNOSTIC PARTNER DASHBOARD:
+- Manage test catalogue.
+- Manage test prices.
+- Manage available slots.
+- Manage bookings.
+- Update booking status.
+- Upload verified reports.
+- View business statistics.
+
+==================================================
+13. AI HEALTHCARE ASSISTANT
+==================================================
+
+Create a floating chatbot named:
+
+"RAJENDRA AI ASSISTANT"
+
+Use Google Gemini or OpenAI through secure backend functions.
+
+AI FEATURES:
+
+A. AI DOCTOR FINDER
+- Understand user requirements.
+- Identify specializations.
+- Identify preferred locations.
+- Search verified doctor records.
+- Display real matching doctors.
+
+B. AI APPOINTMENT ASSISTANT
+- Help users book appointments.
+- Show actual available slots.
+- Explain appointment procedures.
+- Provide booking status for authenticated users.
+
+C. AI PHARMACY FINDER
+- Find nearby pharmacies.
+- Display real store records.
+- Show directions.
+- Help users contact stores.
+
+D. AI MEDICINE SEARCH
+- Search verified product catalogue.
+- Search product composition.
+- Display manufacturer information.
+- Show store availability.
+
+E. AI CUSTOMER SUPPORT
+- Explain services.
+- Answer business questions.
+- Help customers navigate the application.
+- Guide users through booking.
+
+F. MULTILINGUAL AI
+- English.
+- Hindi.
+- Odia.
+
+G. AI VOICE ASSISTANT
+- Voice-based navigation.
+- Speech-to-text where supported.
+- Text-to-speech where supported.
+- Voice commands for doctor and pharmacy discovery.
+
+SAFETY:
+AI must not diagnose diseases, prescribe medicines, suggest dosage, or recommend substitutions.
+
+Do not invent doctors, clinics, products, prices, or availability.
+
+Use verified database records and approved information sources.
+
+==================================================
+14. AI SMART SEARCH
+==================================================
+
+Implement natural language search.
+
+Examples:
+
+"I need a skin specialist near Bhubaneswar."
+
+"Show pharmacies near my current location."
+
+"Find a dentist available tomorrow."
+
+"Check whether this product is available at Rajendra Pharma."
+
+The system should:
+- Understand user intent.
+- Extract filters.
+- Query actual database records.
+- Return relevant results.
+- Display useful links and actions.
+
+Use semantic search or database search with AI-assisted query understanding.
+
+Do not let AI independently fabricate search results.
+
+==================================================
+15. AI ENQUIRY MANAGEMENT
+==================================================
+
+Implement intelligent enquiry processing.
+
+When a customer submits an enquiry:
+- Classify enquiry.
+- Identify requested product or service.
+- Extract relevant details.
+- Generate summary.
+- Assign priority.
+- Suggest response.
+
+ADMIN CAN:
+- View enquiry.
+- Review AI summary.
+- Approve response.
+- Send response.
+- Update enquiry status.
+- Export reports.
+
+AI-generated responses must be reviewed before being sent.
+
+==================================================
+16. AI BUSINESS ANALYTICS
+==================================================
+
+Create an intelligent business dashboard.
+
+DISPLAY:
+- Total users.
+- Total doctors.
+- Total clinics.
+- Total pharmacies.
+- Total appointments.
+- Completed appointments.
+- Pending appointments.
+- Total enquiries.
+- Successful payments.
+- Refunds.
+- Monthly trends.
+
+AI INSIGHTS:
+- Popular specializations.
+- Most booked doctors.
+- Most searched products.
+- Popular pharmacy locations.
+- Customer enquiry patterns.
+- Appointment trends.
+- Business performance summaries.
+
+Use actual database data only.
+
+Do not generate fake revenue or sales figures.
+
+==================================================
+17. RAZORPAY PAYMENT GATEWAY
+==================================================
+
+Integrate Razorpay into the complete platform.
+
+PAYMENT METHODS:
+- UPI.
+- UPI QR where supported.
+- Debit Cards.
+- Credit Cards.
+- Net Banking.
+- Eligible Wallets.
+- Other supported payment methods.
+
+PAYMENT MODULES:
+1. Doctor appointment payments.
+2. Diagnostic booking payments.
+3. Eligible pharmacy order payments.
+4. Partner subscription payments where offered.
+
+PAYMENT WORKFLOW:
+
+1. Customer selects a service.
+2. Backend validates the amount.
+3. Backend creates Razorpay order.
+4. Frontend opens Razorpay Checkout.
+5. Customer completes payment.
+6. Backend verifies payment signature.
+7. Webhook verifies final payment status.
+8. Database records verified transaction.
+9. Booking or order status is updated.
+10. Customer receives confirmation.
+
+PAYMENT FEATURES:
+- Payment history.
+- Full refunds.
+- Partial refunds where supported.
+- Payment receipts.
+- Digital invoices.
+- Coupon management.
+- GST calculations where applicable.
+- Transaction reconciliation.
+- Failed payment handling.
+- Duplicate payment prevention.
+
+ADMIN PAYMENT DASHBOARD:
+- Successful transactions.
+- Failed transactions.
+- Pending payments.
+- Total collected amounts.
+- Refunds.
+- Daily collections.
+- Monthly collections.
+- Transaction filtering.
+- CSV exports.
+
+SECURITY:
+- Keep Razorpay secrets server-side.
+- Verify payment signatures.
+- Verify webhook signatures.
+- Validate payment amount and currency.
+- Use idempotency.
+- Never confirm a payment from frontend data alone.
+- Never store card numbers, CVV, or UPI PIN.
+
+Use Razorpay Test Mode before production.
+
+Verify merchant onboarding and applicable business eligibility.
+
+==================================================
+18. N8N CLOUD AUTOMATION
+==================================================
+
+Integrate n8n Cloud through secure webhooks.
+
+Create these automation workflows:
+
+WORKFLOW 1:
+Appointment confirmation.
+- Trigger on verified booking.
+- Send email.
+- Send WhatsApp notification where configured.
+- Record notification status.
+
+WORKFLOW 2:
+Appointment reminders.
+- Check upcoming appointments.
+- Send reminders.
+- Update notification status.
+
+WORKFLOW 3:
+Appointment cancellation.
+- Notify patient.
+- Notify doctor.
+- Trigger eligible refund workflow.
+
+WORKFLOW 4:
+Payment notification.
+- Process verified payment event.
+- Generate receipt.
+- Notify customer.
+
+WORKFLOW 5:
+Medicine enquiry.
+- Classify enquiry.
+- Generate summary.
+- Notify pharmacy.
+
+WORKFLOW 6:
+AI customer support.
+- Connect AI provider.
+- Retrieve approved platform information.
+- Return response.
+
+WORKFLOW 7:
+Doctor registration.
+- Send application acknowledgement.
+- Notify administrator.
+- Track verification.
+
+WORKFLOW 8:
+Daily admin report.
+- Appointments.
+- Enquiries.
+- Verified payments.
+- Refunds.
+- Operational activity.
+
+WORKFLOW 9:
+Diagnostic booking confirmation.
+- Notify customer.
+- Notify diagnostic centre.
+
+WORKFLOW 10:
+Low inventory alert.
+- Check stock thresholds.
+- Notify pharmacy staff.
+
+WORKFLOW 11:
+Failed payment monitoring.
+- Identify failed payment events.
+- Notify relevant users where appropriate.
+- Prevent duplicate charges.
+
+WORKFLOW 12:
+Weekly business report.
+- Generate weekly summary.
+- Send to authorized administrators.
+
+IMPORTANT:
+Supabase must remain the source of truth for bookings, users, products, and verified payment records.
+
+n8n should handle automation, not primary database transactions.
+
+The core website must continue operating if n8n becomes temporarily unavailable.
+
+Provide importable n8n workflow JSON files and setup instructions.
+
+==================================================
+19. NOTIFICATION SYSTEM
+==================================================
+
+Implement:
+- Email notifications.
+- SMS notifications.
+- WhatsApp notifications.
+- Push notifications.
+
+EVENTS:
+- Account registration.
+- Appointment confirmation.
+- Appointment reminders.
+- Appointment rescheduling.
+- Appointment cancellation.
+- Payment success.
+- Refund updates.
+- Diagnostic booking confirmation.
+- Product enquiry updates.
+
+Allow users to configure their notification preferences.
+
+==================================================
+20. PATIENT DASHBOARD
+==================================================
+
+Create a simple and professional patient dashboard.
+
+DISPLAY:
+- Upcoming appointments.
+- Appointment history.
+- Saved doctors.
+- Preferred pharmacy.
+- Diagnostic bookings.
+- Payment history.
+- Uploaded prescriptions.
+- Medical documents.
+- Notifications.
+- Profile details.
+- Login and security history.
+
+PATIENT ACTIONS:
+- Book appointment.
+- Cancel appointment.
+- Reschedule appointment.
+- Download receipt.
+- View booking details.
+- Upload documents.
+- Manage profile.
+- Manage privacy and consent.
+
+==================================================
+21. ADMIN DASHBOARD
+==================================================
+
+Create a centralized administration dashboard.
+
+MODULES:
+1. Dashboard analytics.
+2. User management.
+3. Doctor management.
+4. Doctor verification.
+5. Clinic management.
+6. Pharmacy management.
+7. Diagnostic centre management.
+8. Product management.
+9. Inventory management.
+10. Appointment management.
+11. Payment management.
+12. Refund management.
+13. Enquiry management.
+14. AI assistant configuration.
+15. API integrations.
+16. n8n automation.
+17. Notification management.
+18. Storage management.
+19. Login history.
+20. Security logs.
+21. Website content management.
+22. Reports and analytics.
+23. Business settings.
+
+==================================================
+22. API INTEGRATION MANAGER
+==================================================
+
+Create a dedicated administrator page:
+
+"API INTEGRATIONS & CONNECTIONS"
+
+Allow administrators to configure approved third-party integrations.
+
+CATEGORIES:
+- AI Providers.
+- Payment Gateways.
+- Maps.
+- Email.
+- SMS.
+- WhatsApp.
+- Healthcare APIs.
+- Diagnostic APIs.
+- Storage.
+- Analytics.
+- Automation.
+
+SUPPORT:
+- Gemini.
+- OpenAI.
+- Razorpay.
+- Google Maps.
+- Cloudinary.
+- Supabase.
+- n8n.
+- Email providers.
+- WhatsApp Business.
+- SMS providers.
+- Custom REST APIs.
+
+FEATURES:
+- Add integration.
+- Edit configuration.
+- Enable integration.
+- Disable integration.
+- Test connection.
+- Display connection status.
+- View last successful connection.
+- View errors.
+- View usage information.
+- Open documentation.
+
+Allow secure configuration through server-side secrets.
+
+Never expose credentials in browser storage or frontend source code.
+
+Do not promise that external APIs are free.
+
+==================================================
+23. STORAGE AND DOCUMENT MANAGEMENT
+==================================================
+
+Use Supabase Storage for:
+- User profile images.
+- Doctor images.
+- Clinic images.
+- Pharmacy images.
+- Product images.
+- Prescriptions.
+- Medical reports.
+- Diagnostic reports.
+- Invoices.
+- Payment receipts.
+
+Implement:
+- Separate storage buckets.
+- Public and private storage policies.
+- Signed URLs.
+- File validation.
+- Upload size restrictions.
+- File deletion.
+- Storage usage monitoring.
+- Access logging.
+- Document retention.
+
+Medical documents must remain private.
+
+Use encrypted and access-controlled storage.
+
+Never make prescriptions or medical reports publicly accessible.
+
+Use free-tier storage for development and suitable initial testing, but support upgrading to paid storage without changing application architecture.
+
+==================================================
+24. DATABASE ARCHITECTURE
+==================================================
+
+Use Supabase PostgreSQL.
+
+Create normalized tables:
+
+1. profiles
+2. roles
+3. doctors
+4. doctor_specializations
+5. doctor_verifications
+6. patients
+7. clinics
+8. pharmacies
+9. diagnostic_centres
+10. products
+11. product_categories
+12. manufacturers
+13. pharmacy_inventory
+14. appointments
+15. doctor_availability
+16. appointment_slots
+17. diagnostic_tests
+18. diagnostic_bookings
+19. prescriptions
+20. medical_documents
+21. enquiries
+22. payments
+23. payment_orders
+24. refunds
+25. invoices
+26. notifications
+27. chatbot_conversations
+28. chatbot_messages
+29. saved_doctors
+30. reviews
+31. login_history
+32. audit_logs
+33. api_integrations
+34. automation_logs
+35. inventory_transactions
+36. coupons
+37. business_subscriptions
+38. webhook_events
+
+Implement:
+- Primary keys.
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- Relationships.
+- Timestamps.
+- Appropriate soft deletion.
+- Database migrations.
+
+Implement Row Level Security for all sensitive data.
+
+Create database policies to ensure users cannot access another user's private information.
+
+==================================================
+25. SECURITY AND COMPLIANCE
+==================================================
+
+Implement:
+- Secure authentication.
+- Row Level Security.
+- Role-based access.
+- Server-side validation.
+- Secure file uploads.
+- Rate limiting.
+- Audit logs.
+- Secure API integrations.
+- HTTPS.
+- Payment verification.
+- Session management.
+- Consent-based data processing.
+- Data retention policies.
+- Secure backups.
+
+Consider applicable Indian regulations, including the Digital Personal Data Protection Act and rules in force, applicable pharmacy and telemedicine regulations, and ABDM interoperability requirements where relevant.
+
+Do not claim any certification or regulatory approval without verification.
+
+==================================================
+26. SEO AND PERFORMANCE
+==================================================
+
+Implement:
+- SEO-friendly URLs.
+- Page titles.
+- Meta descriptions.
+- Open Graph tags.
+- Sitemap.
+- Robots.txt.
+- Image optimization.
+- Lazy loading.
+- Responsive layouts.
+- Fast loading.
+- Error handling.
+- Accessibility.
+- Structured data where appropriate.
+
+==================================================
+27. DEPLOYMENT AND HOSTING
+==================================================
+
+Use:
+- GitHub for source code.
+- Netlify for frontend hosting.
+- Supabase Cloud for database, authentication, storage, and serverless functions.
+- n8n Cloud for automation.
+- Cloudinary optionally for image optimization.
+
+DEPLOYMENT REQUIREMENTS:
+
+1. Create a clean GitHub repository.
+2. Configure frontend build.
+3. Connect GitHub to Netlify.
+4. Connect Supabase project.
+5. Configure environment variables.
+6. Configure Edge Functions.
+7. Configure Razorpay Test Mode.
+8. Configure n8n Cloud webhooks.
+9. Configure domain and HTTPS.
+10. Perform production testing.
+
+Provide a simple deployment guide that a non-DevOps business owner can follow.
+
+Do not require the owner to manage servers.
+
+IMPORTANT:
+Explain all free-tier limitations, inactivity policies, usage quotas, storage limits, and possible upgrade requirements.
+
+Implement database backup and restoration procedures.
+
+Do not assume free plans provide automatic backups or uninterrupted availability.
+
+==================================================
+28. TESTING AND QUALITY ASSURANCE
+==================================================
+
+Test all important modules:
+
+AUTHENTICATION:
+- Registration.
+- Login.
+- Logout.
+- Password reset.
+- Role permissions.
+- Session history.
+
+APPOINTMENTS:
+- Doctor search.
+- Slot availability.
+- Booking.
+- Double-booking prevention.
+- Rescheduling.
+- Cancellation.
+
+PAYMENTS:
+- Successful payment.
+- Failed payment.
+- Signature verification.
+- Duplicate webhook.
+- Refund.
+- Reconciliation.
+
+PHARMACY:
+- Product search.
+- Inventory.
+- Availability.
+- Enquiries.
+
+AI:
+- Doctor search.
+- Product search.
+- AI chatbot.
+- Unsupported medical queries.
+- API failure handling.
+
+AUTOMATION:
+- n8n webhook delivery.
+- Retry handling.
+- Notification tracking.
+- Failed workflow recovery.
+
+SECURITY:
+- RLS policies.
+- Unauthorized access.
+- API key protection.
+- File permissions.
+- Admin permissions.
+
+Test the application on mobile, tablet, and desktop.
+
+==================================================
+29. DEVELOPMENT EXECUTION INSTRUCTIONS
+==================================================
+
+Develop the application in the following order.
+
+PHASE 1:
+Project architecture, branding, responsive UI, and homepage.
+
+PHASE 2:
+Supabase configuration, database schema, and authentication.
+
+PHASE 3:
+Patient, doctor, admin, clinic, and pharmacy dashboards.
+
+PHASE 4:
+Doctor discovery and appointment booking.
+
+PHASE 5:
+Clinic and pharmacy locator with Google Maps.
+
+PHASE 6:
+Medicine catalogue and inventory management.
+
+PHASE 7:
+Diagnostic booking.
+
+PHASE 8:
+Razorpay payment integration.
+
+PHASE 9:
+AI assistant and intelligent search.
+
+PHASE 10:
+n8n Cloud automation.
+
+PHASE 11:
+Login history, activity logs, and API integrations manager.
+
+PHASE 12:
+Notifications, storage, and reports.
+
+PHASE 13:
+Security testing, integration testing, and deployment.
+
+Do not skip phases.
+
+After completing each phase:
+- Verify functionality.
+- Test APIs.
+- Check database operations.
+- Fix errors.
+- Document configuration.
+- Proceed to the next phase.
+
+==================================================
+30. FINAL DELIVERABLES
+==================================================
+
+Provide:
+
+1. Complete React frontend source code.
+2. Complete Supabase backend configuration.
+3. PostgreSQL database migrations.
+4. Row Level Security policies.
+5. Edge Functions.
+6. Razorpay integration.
+7. AI integration.
+8. n8n workflow JSON exports.
+9. API documentation.
+10. Entity relationship diagram.
+11. Admin dashboard.
+12. Doctor dashboard.
+13. Pharmacy dashboard.
+14. Clinic dashboard.
+15. Diagnostic partner dashboard.
+16. Patient dashboard.
+17. Login history system.
+18. Storage configuration.
+19. GitHub repository structure.
+20. Netlify deployment configuration.
+21. Environment variable example file.
+22. README documentation.
+23. Testing documentation.
+24. Production deployment guide.
+
+FINAL INSTRUCTION:
+
+Build a complete, secure, responsive, production-ready healthcare ecosystem.
+
+Every feature must be connected to the actual backend.
+
+Every appointment must use real availability.
+
+Every payment must be verified.
+
+Every store location must be based on actual registered business data.
+
+Every AI response involving company services, doctors, products, or availability must use verified records.
+
+All sensitive information must be protected.
+
+Do not use dummy records as production data.
+
+Provide a polished user experience with minimum steps and clear navigation.
+
+The finished application should be ready for deployment using managed cloud services without requiring traditional DevOps infrastructure.
+
+Build this as a scalable healthcare business platform that can expand across Odisha and eventually throughout India.
